@@ -27,13 +27,15 @@ const students = {
     },
     letter: `Dear Krish,
 
-Welcome to Ahmedabad University and to our Circle of Care, Hindon River!
+One thing I really hope you don't do over the next few months is compare your beginning with someone else's journey. You'll meet people who seem confident from Day 1. People who make friends instantly. People who already know what career they want. People who look like they've got everything sorted.
 
-As you take your first steps into this exciting new chapter of university life, remember that every great code, discovery, and ambition starts with curiosity and courage. You bring a unique energy and passion for learning that enriches our whole group.
+Most of the time...They don't. Everyone is figuring things out in their own way, even if it doesn't look like it.
 
-College is a canvas waiting for your ideas, your drive, and your leadership. Whenever you need guidance, a quick chat over coffee, or support navigating campus, remember that your Student Mitrs are always right here by your side.
+So be patient with yourself. You don't have to become someone impressive overnight. Just keep showing up. Keep learning. Keep being curious. The rest has a funny way of falling into place when you least expect it.
 
-Embrace every challenge, build lasting friendships, and keep pushing your boundaries. We are thrilled to have you in Hindon River!`
+And if you ever need anything, or nothing at all, just come and say hi. We'd genuinely love to know how you're doing.
+
+See you around campus.❤️`
   },
 
   "9154": {
@@ -54,13 +56,23 @@ Embrace every challenge, build lasting friendships, and keep pushing your bounda
     },
     letter: `Dear Arnav,
 
-Welcome to Hindon River!
+Can I tell you something before your college journey properly begins?
 
-Your journey at Ahmedabad University is going to be filled with remarkable milestones, deep discussions, and unforgettable moments. The classic architectural grace and warm horizons ahead reflect the steady determination you bring.
+Right now, Ahmedabad University probably feels full of unfamiliar faces. New classrooms. New routines. New names to remember. It can feel exciting... and honestly, a little overwhelming too. But I hope one thing starts feeling familiar from today.
 
-Never hesitate to dream big, explore new interests outside your comfort zone, and reach out whenever you need a helping hand or friendly conversation on campus.
+Us.
 
-We are so proud to welcome you to our Circle of Care. Let’s make this orientation and the years ahead truly legendary!`
+We've only known each other for a few days, which is honestly funny when you think about it. A week ago, we didn't even know your name. And now, here we are, genuinely hoping that your next four years turn out to be some of the best years of your life. Life works in strange ways like that.
+
+Sometimes the people who start as complete strangers quietly become the ones you know you can count on. Maybe that'll be us. Maybe we'll just wave at each other on campus. Maybe one day you'll randomly text us because you're confused about something, or maybe just because you feel like sharing good news. Whatever it is, we hope you never feel like you're bothering us. You're not.
+
+In fact, if there's one thing we hope you remember after reading this, it's this: You already know two people on this campus. So if you're ever confused about academics, lost during registration, excited about something, frustrated after a long day, or simply looking for someone who'll listen without judging… Don't overthink it. Just text us. We may not always have every answer, but we'll always make time for you.
+
+And I hope, months from now, when this place starts feeling familiar and you find your own people, you look back at your first week and smile... because before everything else began, there were already two seniors quietly cheering for you.
+
+Welcome to Hindon River, Arnav.
+
+We're really happy you're here.`
   },
 
   "3608": {
@@ -81,13 +93,23 @@ We are so proud to welcome you to our Circle of Care. Let’s make this orientat
     },
     letter: `Dear Sahana,
 
-Welcome home to Hindon River!
+There is something quietly beautiful about the first day of college.
 
-Like a serene night sky illuminated by glowing stars, your creativity and mindful depth shine brightly in everything you do. University life is a masterpiece waiting for your brushstroke, whether through art, culinary passion, or academic exploration.
+It is the day when everyone walks in carrying a thousand little feelings at once; excitement, fear, curiosity, hope, nervousness, and that strange silence people get when they are trying very hard to look okay. And honestly, that is completely normal. Because starting something new is never just about entering a place. It is about stepping into a version of life you have not met yet.
 
-As you navigate new classrooms, clubs, and campus avenues, know that your Student Mitrs Krish & Nidhi are always here to listen, cheer you on, and ensure you feel supported every single day.
+So if today feels a little too big, or a little too new, or a little too much... please know this first:
 
-Trust your instincts and shine on!`
+You do not have to be fearless to belong here.
+
+You do not have to know everything on Day 1. You do not have to speak perfectly. You do not have to have all your answers ready. You do not have to act like someone who has already figured out the next four years of her life. You just have to arrive as yourself. That is enough. More than enough, actually.
+
+And if at any point this new beginning feels heavy, please remember that you are not walking into it alone. Somewhere on this campus, there are two seniors who are already quietly rooting for you, not because we know everything about you yet, but because we know enough to care. We know that a first day can feel huge. We know that a fresh start can also feel a little lonely. And we know that sometimes, all a person needs is one place where they do not have to pretend.
+
+So here's one promise from our side. If there's ever a day when you're confused, stuck, happy, stressed, excited, homesick, or you just feel like talking to someone... Just text us. Seriously. Don't spend twenty minutes wondering, "Should I message them or not?" Just do it. We can't promise we'll have every answer, but we can promise you'll never have to figure things out alone.
+
+Four years from now, I hope you look back at this first day and smile, not because everything was perfect, but because it was the day your college story began. And I hope, somewhere along the way, you remember this little truth: You were never meant to carry this journey alone.
+
+We are really, really glad you are here.`
   },
 
   "7412": {
@@ -108,11 +130,17 @@ Trust your instincts and shine on!`
     },
     letter: `Dear Priyal,
 
-A heartfelt welcome to Hindon River!
+I don't know if you'll remember me saying this four years from now...But I still wanted to say it. When we first got the list of our Circle of Care, there were eighteen names on it. At that time, they were just names on a screen. Today... they're not. You're one of the reasons they're not.
 
-Your vibrant spirit and elegant perspective bring so much warmth to our Circle of Care. Ahmedabad University is a place where your unique talents, style, and creative aspirations can flourish beyond limits.
+I still remember our game session. You stayed till the very end. We laughed. Skribbl. Spent time together. And somewhere in between all that, you quietly stopped feeling like "one of the students" and started feeling like one of our people.
 
-Take time to enjoy the journey, make lifelong friends, and explore all the wonderful opportunities awaiting you. We are always just a call or message away whenever you need advice or a friendly chat.`
+I don't even know when it happened. One moment you were just another name on our Circle of Care list, and somehow, without us even realizing it, you started feeling like someone we were genuinely looking forward to meeting. I think that's the nicest thing about college. Nothing happens overnight. You don't wake up one day and suddenly have your "college life." It happens little by little. One conversation. One inside joke. One person who saves you a seat in class. One friend who texts, "Where are you? We were waiting for you." And before you know it, you've found your people. If that doesn't happen immediately, that's okay too. Please don't think you're doing anything wrong. Some friendships take a little longer, but the ones that stay usually do.
+
+And there's one thing I really want you to remember. If you ever have a question, if you're confused, if something is bothering you, or if you simply feel like talking to someone...Please don't spend ten minutes wondering, "Should I text Nidhi and Krish?" Just text us. Really. We'd much rather receive a random message from you than find out later that you were trying to figure everything out all by yourself. That's what we're here for. Not because we're Student Mitrs. Because we were exactly where you are today. And we know how much it helps when even one person says, "Don't worry. We'll figure it out together."
+
+I don't know what the next four years have planned for you. But I do know one thing. I hope that when you look back at your very first week here, one of the memories that quietly makes you smile is knowing that, right from Day 1, there were two seniors who were genuinely happy you were part of our little Hindon River family.
+
+See you around. ❤️`
   },
 
   "5289": {
@@ -133,11 +161,25 @@ Take time to enjoy the journey, make lifelong friends, and explore all the wonde
     },
     letter: `Dear Samiksha,
 
-Welcome to your new home in Hindon River!
+Can I tell you something that stayed with me after reading your introduction? You probably don't even remember saying it. But I do. When you told us that you're not very confident speaking in English, I didn't think, "Oh, she needs to improve her English." I thought, "She's brave enough to say what most people are too scared to admit."
 
-Your warmth, strategic mind, and gentleness light up every room. Whether thinking through clever moves like a seasoned chess player or sharing genuine kindness with those around you, you make our community a brighter place.
+Do you know something funny? Almost everyone looks confident in the beginning. But if you could read everyone's thoughts, you'd realise most people are worrying about something. Some worry about making friends. Some worry about academics. Some worry about fitting in. And many people worry about speaking English.
 
-University life will give you endless chances to learn, play, and grow. Count on us as your Student Mitrs to help you settle in smoothly and support you in every step.`
+The only difference is...Most people never say it out loud. You did. And I genuinely respect that.
+
+Can I tell you a tiny story? Once, I mispronounced a word in front of my friends. I still remember how embarrassed I felt. 😭 For a few minutes, I wished I had never said that word at all. But do you know what happened after that? I never mispronounced that word again. That one little mistake taught me something. And that's exactly how college works. Nobody comes here knowing everything. Nobody starts college as the most confident person in the room. Everyone is learning. Everyone is making mistakes. Everyone is growing.
+
+And honestly...That's the whole point. So please don't ever think that your English decides how intelligent you are. It doesn't. You are very beautiful and intelligent. When you say 'Didi' to me, I feel like there is a young sister I have in my college and in my COC.
+
+Aur ek baat...Kabhi bhi sirf isliye chup mat rehna because you're scared your English won't sound perfect. Perfect English is never more important than your ideas. Your thoughts deserve to be heard, in whatever language they come. English improve ho jayegi. Thoda time lagega. Practice lagegi. Galtiyan bhi hongi. Par ho jayegi. Bilkul ho jayegi. And jab bhi tumhe lage ki, "Yaar, shayad mujhe message nahi karna chahiye..." Please don't think like that. Whether it's in English… Hindi...Or a mix of both...Just text us. We'll understand. Always.
+
+One day, I genuinely hope you read this letter again and smile because the thing that once scared you has become something you don't even think about anymore.
+
+And when that day comes...I hope you're proud of yourself. Because we'll definitely be proud of you.
+
+Welcome to Hindon River, Samiksha.
+
+We're really happy you're here.`
   },
 
   "1946": {
@@ -158,11 +200,17 @@ University life will give you endless chances to learn, play, and grow. Count on
     },
     letter: `Dear Avani,
 
-Welcome to Hindon River!
+There's a thought that has been on my mind ever since I talked with you. You're beginning college in a city that isn't your home.
 
-Like a beautifully painted canvas filled with impressionist colors and thoughtful books, your personality reflects imagination and elegance. College is your stage to express your ideas and paint your future with bold, brilliant strokes.
+And while that sounds exciting (because it absolutely is!), I also know that sometimes excitement and unfamiliarity arrive together. There might be a day when you suddenly miss the little things. The food that tastes like home. The people who don't need directions to find you. The language you're used to hearing around you. Or maybe you'll be completely fine from Day 1. I honestly hope you are.
 
-Remember that every step forward is a step toward greatness. Krish & Nidhi are here to support your creative journey and cheer for your every success.`
+But if there ever comes a day when Ahmedabad feels a little unfamiliar, or a little too far from Kolkata, I just want you to remember one tiny thing. You don't have to go through that feeling alone. Somewhere on this campus, there are already two people (your mitrs!) who'll always be happy to listen, help, or simply sit with you while you figure things out. We know we've only known each other for a few days. But sometimes that's enough to care. And sometimes, caring is all a person needs on a difficult day.
+
+I also hope you give this city a chance. One café at a time. One conversation at a time. One sunset. One festival. One unexpected friendship. Because one day, you'll probably find yourself walking through these same streets and realise… They don't feel unfamiliar anymore. They feel like memories. And I think that's a beautiful thing.
+
+Until then...Please remember that you already have two people here who are quietly hoping this city is kind to you. We're genuinely so happy you're part of Hindon River.
+
+Here's to new beginnings, unexpected friendships, and hopefully, a place that slowly starts feeling like home. ❤️`
   },
 
   "8731": {
@@ -183,11 +231,19 @@ Remember that every step forward is a step toward greatness. Krish & Nidhi are h
     },
     letter: `Dear Priya,
 
-Welcome to the Hindon River Circle of Care!
+Can I tell you something that I don't think anyone says enough? Thank you for staying. It sounds like such a small thing, doesn't it? But sometimes the smallest things are the ones people remember the most. When we played Skribbl together and the meeting slowly started coming to an end, you were still there. Laughing, playing along, making the moment feel complete. You probably logged in thinking, "It was just a meeting." But for us, it wasn't. It was one of the very first memories we'll always associate with our little Hindon River family. And somehow, that makes me smile.
 
-With the energy of an open blue sky and the resilience of a true team player, you bring energy, enthusiasm, and focus to our group. University is an adventure filled with high jumps, victories, and valuable experiences.
+You know, everyone talks about making the most of college by chasing big moments. The perfect CGPA. The best internship. The biggest achievements. I hope you get all of those. But secretly… I hope you get something even better. I hope you find people who make ordinary days feel special. The kind of friends who save you a seat without you asking. The ones who text, "Where are you? We started without you." The ones who know when you're not okay, even when you keep saying, "I'm fine." Those are the people who quietly become your memories in college.
 
-As you step into new academic fields and athletic pursuits, know that you have a dedicated team in Krish & Nidhi to encourage you every day.`
+And if finding those people takes a little time...Please don't worry. You're not late. You're just writing your story at your own pace. There's one promise we'd like to make before orientation even begins. If there ever comes a day when you feel confused, overwhelmed, excited, homesick, stressed, or you simply need someone who'll listen… Please don't hesitate because you think your question is too small. It isn't. We'd honestly rather receive one random message from you than know you spent the whole day trying to figure everything out alone. That's what we're here for. Not because we're Student Mitrs. But because, not too long ago, we were sitting exactly where you are today, hoping there'd be someone we could turn to.
+
+So here's our promise. As long as we're around, you'll always have two seniors who are quietly cheering for you. Whether we meet every week… Or only once in a while on campus… That won't change.
+
+Welcome to Hindon River, Priya.
+
+Thank you for already making it feel a little more complete.
+
+See you around.`
   },
 
   "6524": {
@@ -208,11 +264,21 @@ As you step into new academic fields and athletic pursuits, know that you have a
     },
     letter: `Dear Prem,
 
-Welcome to Hindon River!
+There's something I kept thinking about before writing this. By the time you read this, orientation would have just begun. You'll probably meet a lot of new people, hear a lot of names, and by the end of the day, everything might feel like a blur. 😭
 
-Like a soulful acoustic melody under a golden autumn sun, your passion for music, sports, and friendship adds harmony to our entire circle. College is about finding your rhythm and composing unforgettable memories.
+And honestly... that's completely normal. Nobody walks into college already knowing where they belong. It happens slowly. One familiar face. One conversation. One person who starts feeling less like "someone from college" and more like "my person." I really hope you find those people.
 
-Whenever you want to jam, chat about sports, or need a steady guide on campus, Krish & Nidhi are right here for you.`
+But until then, I hope you remember one small thing. You don't have to do this alone. A few days ago, you didn't know who Nidhi and Krish were. A few days ago, we didn't know who Prem was either. Funny how quickly that changes. Because now, whenever we think about our Circle of Care, we don't think about a list of students anymore. We think about 17  different people who are all beginning a brand-new chapter, and somehow, we're lucky enough to be a tiny part of it.
+
+That includes you.
+
+So here's one promise from us. If you ever have a question, need help, want to celebrate something, need to vent after a long day, or even if you just randomly see us on campus… Please don't hesitate. Come and say "Hi." You don't need a reason. Some of the nicest conversations start with absolutely no reason at all. And who knows… Maybe a random five-minute conversation today becomes one of those memories you smile about years later.
+
+We don't know what your next four years are going to look like. But we genuinely hope they're full of good people, unexpected opportunities, lots of laughter, and stories you'll enjoy telling long after college is over. And if we're lucky enough to be a small part of that story… We'll consider ourselves really fortunate.
+
+Welcome to Hindon River, Prem.
+
+We're genuinely happy you're here.`
   },
 
   "4370": {
@@ -232,11 +298,17 @@ Whenever you want to jam, chat about sports, or need a steady guide on campus, K
     },
     letter: `Dear Tisha,
 
-Welcome to Hindon River!
+Can I tell you something I genuinely hope you never feel while you're here? That you have to become someone else just to fit in. Because you don't.
 
-Your gentle demeanor and musical spirit bring a serene harmony to our Circle of Care. University life will offer you countless melodies of learning, growth, and joy.
+When we spoke, you told me something that really stayed with me. You said that it takes you a little time to open up. And honestly… I smiled when I read that. Not because there's anything funny about it. But because I thought, "That's completely okay." The world sometimes makes it feel like the loudest people are the ones who make the most meaningful connections. I don't think that's true at all. Some of the kindest people… Some of the strongest friendships… And some of the most genuine conversations… Take a little longer. And that's perfectly okay.
 
-Never hesitate to share your dreams and voice with us. As your Student Mitrs, Krish & Nidhi are committed to making your transition to university life feel smooth, welcoming, and inspiring.`
+So here's one thing I'd love for you to remember. You don't have to become a different version of yourself to fit in here. If you're someone who takes time to open up, that's completely okay. The people who are meant to know you won't mind waiting. And neither will we. So don't wait for the "right reason" to text us. You don't need one. A random "Hi." A question that's been on your mind. Something exciting you want to share. Or even just one of those days when you feel like talking. We'll always be happy to hear from you. Because somewhere between receiving a list of eighteen names and getting to know everyone, you stopped being just another student to us. You became Tisha. And we're genuinely glad you're here.
+
+Maybe one day you'll read this again after a few semesters and laugh because the nervousness feels so far away. I really hope that happens. But until then… Take your time. There is no deadline for feeling at home. And please remember… Even if you walk slowly into this new chapter, you'll never have to walk into it alone.
+
+We're really glad you're part of Hindon River.
+
+See you around, Tisha. 🌼`
   },
 
   "2865": {
@@ -256,11 +328,17 @@ Never hesitate to share your dreams and voice with us. As your Student Mitrs, Kr
     },
     letter: `Dear Ishan,
 
-Welcome to Hindon River!
+There's one thing I wish someone had told me on my very first day of college. Please don't rush your journey. Don't rush friendships because everyone else seems to have found "their people." Don't rush yourself because it looks like everyone around you already knows exactly what they're doing. And don't ever think you're falling behind just because your story looks different from someone else's. College has its own funny way of surprising people. Sometimes the person sitting next to you on the very first day becomes your best friend. Sometimes they don't. Sometimes your closest friends are people you don't even meet until months later. Life doesn't follow a timetable, and neither do good friendships. So give people a chance. Give yourself a chance too. The right people don't always arrive first. But when they do, you'll wonder how college ever felt unfamiliar without them. 
 
-Rooted like evergreen forest pines under a calm moon, your thoughtful nature and steady focus will guide you through great accomplishments at Ahmedabad University.
+And until that day comes, I just want you to remember one thing. You already have two people in your corner. Us. We've only known each other for a few days, but that doesn't stop us from genuinely hoping these next four years are kind to you. If one day you feel confused about academics, lost during registration, stressed before an exam, excited about something, or you simply need someone to listen… Don't hesitate. Just send us a message. You don't need a "big reason" to reach out. Sometimes a simple "Hi, can I ask you something?" is more than enough. And honestly, we'd be happy to hear from you.
 
-Explore every corridor of knowledge and know that your Student Mitrs are here to support your growth, provide insights, and stand by you always.`
+And one more thing...Please don't feel like you should only come to us when something goes wrong. You don't need a question, a problem, or a reason. If you ever see us walking around campus, just come and say, "Hi!" If you feel like sharing something exciting, send us a message. If you got a good grade, tell us. If you joined a club you're excited about, tell us. Sometimes the nicest conversations begin with absolutely no reason at all.
+
+I don't know what the next four years will look like for you. Maybe they'll be exactly what you imagine. Maybe they'll surprise you in the best possible way. But I hope that, years from now, when you look back at your first week, one thought crosses your mind: "I started this journey with two seniors who genuinely wanted me to do well." That's all we've ever hoped for.
+
+Welcome to Hindon River, Ishan.
+
+We're really glad you're here.`
   },
 
   "9043": {
@@ -280,11 +358,25 @@ Explore every corridor of knowledge and know that your Student Mitrs are here to
     },
     letter: `Dear Shlok,
 
-Welcome to Hindon River!
+You know what's funny? When people start a new chapter, everyone talks about new beginnings. Nobody talks about what it takes to leave the old one behind. You've already done that once. You spent time at another university, built a routine there, probably recognized a few faces, knew where things were... and then, somehow, life handed you another beginning.
 
-Like a beacon guiding ships safely along the coast, your clarity, leadership, and calm strength inspire confidence. University is an ocean of opportunities, and you have the vision to navigate it brilliantly.
+I don't know if that was exciting. I don't know if it was difficult. Maybe it was a little bit of both. But I do know this. Starting over takes courage. A lot more courage than people give it credit for. And somehow, without saying much, you reminded us of that.
 
-Whenever you need a sounding board or campus tips, Krish & Nidhi are right here. Anchor yourself in learning and reach for the stars!`
+Do you remember our very first meeting? Before anyone else gathered the courage... You were the first person to switch your camera on. You probably didn't think much of it. But we did. Because in that tiny moment, before we'd even met everyone, your face became the very first one we associated with our Circle of Care.
+
+Can I tell you something I've noticed? The best college memories are almost never planned. Nobody ever says, "Today at 3:40 p.m. I'm going to make a memory I'll remember forever." 😭It just... happens. A random conversation. A last-minute chai break. Getting stuck on a project with people who eventually become your closest friends. A professor saying something that changes the way you look at life. And one day, years later, you suddenly remember those moments and smile for no reason. I really hope your next four years are full of moments like that.
+
+There's one thing I really hope you remember. Coming to a new university doesn't mean leaving your old journey behind. Whatever you've learned, whatever you've experienced, whatever has made you who you are, it all comes with you. You're not beginning from zero. You're simply continuing your story... just in a different place. And honestly, I think that's a pretty exciting place to be.
+
+One day, maybe during a random semester, maybe after a really bad exam, or maybe after one of those weeks where nothing seems to make sense...I hope you remember something. You don't have to figure everything out by yourself. Seriously. If there's ever a moment where you think, "I wish I had someone to ask..." ...don't let that thought sit with you for too long. Just text us. We might not always have the perfect answer. But we'd be genuinely happy to listen, help, or simply remind you that one confusing week doesn't define your entire college journey.
+
+And one last thing...
+
+Thank you.
+
+Not for anything huge. Just for being the first smile we saw. I don't think you'll ever realise how much that tiny moment helped us too. Welcome to Ahmedabad University, Shlok.
+
+We're genuinely happy your story continues here. See you around campus.`
   },
 
   "7158": {
@@ -304,11 +396,21 @@ Whenever you need a sounding board or campus tips, Krish & Nidhi are right here.
     },
     letter: `Dear Aryaa,
 
-Welcome to Hindon River!
+Can I tell you something that you probably don't even realize you did? Long before orientation began...Long before we met properly...Long before Ahmedabad University started feeling like a university… You reminded us why we wanted to become Student Mitras in the first place. When you sent that message saying how welcomed you felt... I don't think you realized what it meant to us.
 
-Your creative grace and musical elegance add a delightful tempo to our Circle of Care. As you begin your journey at Ahmedabad University, let your passion guide your steps and your curiosity spark new ideas.
+We had spent days planning meetings, wondering if people would join, thinking about games, hoping everyone would feel comfortable... and then your message arrived.
 
-Remember that Krish & Nidhi are always available to help you navigate campus life and celebrate your milestones along the way.`
+For you, it might have been just a few lines. For us, it felt much bigger than that. It reminded us that even the smallest act of appreciation can stay with someone for a very long time.
+
+So before this letter becomes about you...I just want to say thank you. Genuinely. Because you reminded us that kindness has this funny way of travelling. Someone makes you feel welcomed… You notice it… You say thank you… And without even realizing it, you've made the other person feel just as welcomed too. I hope you never lose that.
+
+The world has enough people who notice mistakes. I hope you always remain someone who notices kindness. Because people like that quietly make every place a little better. As your journey in college begins, there will be days that are exciting, confusing, unforgettable, and probably a few that feel a little overwhelming too. That's normal. Every senior you look up to today has stood exactly where you are. Wondering if they'd fit in. Wondering if they were enough. Wondering when this place would finally start feeling like home. And one day… Without even realizing it...It does. Not all at once. Just little by little.
+
+One familiar face. One favourite classroom. One inside joke. One friendship. One "good morning" from someone you didn't know a month ago. That's how a university slowly becomes home. And if there ever comes a day when it doesn't feel like home...Please remember this. You don't have to carry that feeling alone. Whether it's something exciting you want to celebrate, something confusing you need help with, or simply one of those days where you need someone to listen… Our chats are always open. Not because we're Student Mitrs. Because we're people. And sometimes that's all someone really needs.
+
+One last thing… I have a strange feeling that one day, you'll make another new student feel exactly the way you made us feel. Seen. Appreciated. Welcomed. If that happens… I hope you'll remember this letter. Because kindness has a beautiful habit of coming full circle. We're genuinely so happy that our paths crossed, Aarya.
+
+See you around campus. 🌼`
   },
 
   "3819": {
@@ -328,11 +430,15 @@ Remember that Krish & Nidhi are always available to help you navigate campus lif
     },
     letter: `Dear Daivik,
 
-Welcome to Hindon River!
+One thing I really hope you don't do over the next few months is compare your beginning with someone else's journey. You'll meet people who seem confident from Day 1. People who make friends instantly. People who already know what career they want. People who look like they've got everything sorted.
 
-Like a flowing river giving life to lush meadows, your grounded wisdom and natural curiosity bring balance to our group. College is a fertile ground where your thoughts and aspirations will grow into strong trees.
+Most of the time...They don't. Everyone is figuring things out in their own way, even if it doesn't look like it.
 
-Whenever you need advice, campus insights, or a quiet chat, Krish & Nidhi are always nearby to support you.`
+So be patient with yourself. You don't have to become someone impressive overnight. Just keep showing up. Keep learning. Keep being curious. The rest has a funny way of falling into place when you least expect it.
+
+And if you ever need anything, or nothing at all, just come and say hi. We'd genuinely love to know how you're doing.
+
+See you around campus.❤️`
   },
 
   "5462": {
@@ -352,11 +458,15 @@ Whenever you need advice, campus insights, or a quiet chat, Krish & Nidhi are al
     },
     letter: `Dear Ria,
 
-Welcome home to Hindon River!
+One thing I really hope you don't do over the next few months is compare your beginning with someone else's journey. You'll meet people who seem confident from Day 1. People who make friends instantly. People who already know what career they want. People who look like they've got everything sorted.
 
-Your gentle kindness and bright demeanor bloom like spring cherry blossoms. Ahmedabad University offers you endless avenues to express yourself, form true friendships, and excel in your studies.
+Most of the time...They don't. Everyone is figuring things out in their own way, even if it doesn't look like it.
 
-Count on Krish & Nidhi to support you with warmth, enthusiasm, and guidance whenever you need it.`
+So be patient with yourself. You don't have to become someone impressive overnight. Just keep showing up. Keep learning. Keep being curious. The rest has a funny way of falling into place when you least expect it.
+
+And if you ever need anything, or nothing at all, just come and say hi. We'd genuinely love to know how you're doing.
+
+See you around campus.❤️`
   },
 
   "8275": {
@@ -376,11 +486,19 @@ Count on Krish & Nidhi to support you with warmth, enthusiasm, and guidance when
     },
     letter: `Dear Deeya,
 
-Welcome to Hindon River!
+One day, when you're graduating from Ahmedabad University, I don't think you'll remember what you wore on your first day. You probably won't remember your first timetable either. Half the people you meet this week might become strangers, and people who are strangers today might end up becoming your favourite part of these four years.
 
-Like the warm radiance of a sunrise over river waters, your positive energy lights up our Circle of Care. University life is your time to shine bright, discover your passions, and illuminate new paths.
+Funny how life works, isn't it? But there's one thing I really, really hope you never forget. I hope you never forget how you felt when this journey began.
 
-Krish & Nidhi are thrilled to welcome you and are always here to help you shine even brighter.`
+Because if I'm being honest...The first day of university is such a weird day. Everyone looks like they know exactly what they're doing. Everyone seems confident. Everyone seems like they've already found their people. But here's a little secret I've learned. Almost nobody actually feels that way. Most people are quietly wondering… "Will I fit in?" "Will I make friends?" "What if everyone here is smarter than me?" "What if I don't belong?" So if, at any point, you find yourself feeling even a tiny bit of any of those things... Please don't sit with them all by yourself. This campus might still be new to you, but here's one thing that isn't. 
+
+You already have two people here. 
+
+Two people who were genuinely excited when your name appeared in our Circle of Care. Two people who are already rooting for you, even before you've attended your first lecture, joined your first club, or made your first friend.
+
+We may have known you for only a few days, but somehow that doesn't really matter. The funny thing about this university is that it has a way of turning complete strangers into people who quietly look out for each other. And we'd really like to be those people for you.
+
+There are already two seniors quietly cheering for you.`
   },
 
   "1637": {
@@ -400,11 +518,15 @@ Krish & Nidhi are thrilled to welcome you and are always here to help you shine 
     },
     letter: `Dear Harnav,
 
-Welcome to Hindon River!
+One thing I really hope you don't do over the next few months is compare your beginning with someone else's journey. You'll meet people who seem confident from Day 1. People who make friends instantly. People who already know what career they want. People who look like they've got everything sorted.
 
-With the clarity of alpine mountain streams and the strength of high peaks, you bring determination and focus to our group. College is a mountain climb worth every step, and the view from the top will be extraordinary.
+Most of the time...They don't. Everyone is figuring things out in their own way, even if it doesn't look like it.
 
-Whenever you need direction, campus tips, or a friendly guide, your Student Mitrs Krish & Nidhi are here for you.`
+So be patient with yourself. You don't have to become someone impressive overnight. Just keep showing up. Keep learning. Keep being curious. The rest has a funny way of falling into place when you least expect it.
+
+And if you ever need anything, or nothing at all, just come and say hi. We'd genuinely love to know how you're doing.
+
+See you around campus.❤️`
   },
 
   "6901": {
@@ -424,11 +546,15 @@ Whenever you need direction, campus tips, or a friendly guide, your Student Mitr
     },
     letter: `Dear Tia,
 
-Welcome to Hindon River!
+If there's one thing I hope you never feel during your time here, it's that you have to carry everything by yourself. I know... we're almost strangers right now. We've only known each other for a few days. Funny how life works sometimes. People who don't know each other today somehow become the people cheering for each other tomorrow. I really hope that happens for you. Not just with us. With your classmates. Your future friends. Your professors.
 
-Embodied with the dignity of timeless heritage and the soothing flow of river streams, your presence enriches our Circle of Care. Ahmedabad University is an open door to endless wisdom and lifelong friendships.
+I hope you find people who make this place feel a little lighter on the difficult days and a little brighter on the happy ones. And until you find those people completely… Please remember that you already have two. Us. Not because we're Student Mitrs. Not because it's our responsibility. But because somewhere along the way, your name quietly stopped being "another student" to us. Now it's Tia.
 
-Your Student Mitrs Krish & Nidhi are honored to walk beside you as you write this beautiful new chapter.`
+Someone we'll smile at if we pass each other on campus. Someone we'll always be happy to hear from. Someone we'll quietly root for, even when you don't know we're doing it. There will probably be a day when you'll think, "It's okay... I'll figure it out myself." And maybe you will. But I hope, just once before you do, you'll remember us. Send the message. Ask the question. Share the excitement. Celebrate the small win. Complaining about the difficult day. You don't have to earn the right to do that. You already have it.
+
+One day, years from now, you might not remember every orientation activity or every meeting we had. But I really hope you remember this feeling. That before your first lecture had even begun… There were already two seniors who were genuinely happy that you were here. And we still will be. 
+
+See you around, Tia.`
   }
 };
 
