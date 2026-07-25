@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hindon River • Circle of Care | Ahmedabad University Orientation</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- CDN Libraries: Three.js, GSAP, Canvas Confetti, html2pdf -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+  <!-- Custom Cursor Trailer -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-outline" id="cursor-outline"></div>
+
+  <!-- Animated Preloader Screen -->
+  <div id="preloader" class="preloader-overlay">
+    <div class="loader-content">
+      <div class="loader-emblem">
+        <div class="emblem-ring"></div>
+        <i class="fa-solid fa-water emblem-icon"></i>
+      </div>
+      <h2 class="loader-title">Hindon River</h2>
+      <p class="loader-sub">Circle of Care • Ahmedabad University</p>
+      
+      <div class="loader-bar-container">
+        <div class="loader-bar-fill" id="loader-fill"></div>
+      </div>
+      
+      <div class="loader-meta">
+        <span id="loader-percent">0%</span>
+        <span class="loader-quote">Gathering secret letters along the river...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3D WebGL Background Canvas -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- Background Ambient Glow Orbs -->
+  <div class="ambient-glow orb-1" id="orb-1"></div>
+  <div class="ambient-glow orb-2" id="orb-2"></div>
+  <div class="ambient-glow orb-3" id="orb-3"></div>
+
+  <!-- Navigation / Top Header -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <div class="nav-logo-icon">
+        <i class="fa-solid fa-water"></i>
+      </div>
+      <div class="nav-titles">
+        <span class="nav-title">Hindon River</span>
+        <span class="nav-tag">Circle of Care</span>
+      </div>
+    </div>
+
+    <div class="nav-actions">
+      <div class="nav-mitrs-pill">
+        <i class="fa-solid fa-heart heart-pulse"></i>
+        <span>Student Mitrs: <strong>Krish Pundhir</strong> & <strong>Nidhi Patel</strong></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main View Container -->
+  <main class="app-viewport">
+
+    <!-- HOME & HERO SECTION -->
+    <section id="home-section" class="section-view active-view">
+      <div class="hero-container">
+        
+        <div class="hero-badge animate-entrance">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>AHMEDABAD UNIVERSITY • ORIENTATION 2026</span>
+        </div>
+
+        <h1 class="hero-title animate-entrance">
+          <span class="title-main">Hindon River</span>
+          <span class="title-sub">Circle of Care</span>
+        </h1>
+
+        <div class="hero-mitrs animate-entrance">
+          <div class="mitrs-badge">
+            <i class="fa-solid fa-shield-heart"></i>
+            <span>Student Mitrs: <strong>Krish Pundhir</strong> & <strong>Nidhi Patel</strong></span>
+          </div>
+        </div>
+
+        <!-- Polaroid Instant Camera Photo of COC Group -->
+        <div class="coc-polaroid-wrapper animate-entrance">
+          <div class="coc-polaroid-card">
+            <div class="polaroid-pin-tape"></div>
+            <div class="polaroid-photo-frame">
+              <img src="./src/assets/images/coc_group_photo_1784914410965.jpg" alt="Hindon River Circle of Care Group Photo" class="polaroid-photo" referrerPolicy="no-referrer" />
+            </div>
+            <div class="polaroid-label">
+              <span class="polaroid-handwriting">Hindon River • Circle of Care Batch 2026 📸</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="hero-desc animate-entrance">
+          Every journey begins with a small secret. Scan your name card. Unlock your message.
+          This little note was written especially for you.
+        </p>
+
+        <div class="hero-cta-wrapper animate-entrance">
+          <button id="hero-cta-btn" class="btn-primary-glow">
+            <span>Get Your Secret Message</span>
+            <i class="fa-solid fa-arrow-down-long"></i>
+            <div class="btn-glow-layer"></div>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- PIN SECTION EMBEDDED IN HOME -->
+      <div id="pin-section-anchor" class="pin-section-container">
+        <div class="glass-card pin-glass-card" id="pin-card-element">
+          
+          <div class="card-header-icon">
+            <div class="lock-icon-glow">
+              <i class="fa-solid fa-lock" id="lock-card-icon"></i>
+            </div>
+          </div>
+
+          <h3 class="card-title">Unlock Your Letter</h3>
+          <p class="card-subtitle">Enter the 4-digit secret PIN from your physical name card</p>
+
+          <!-- 4-Digit PIN Input Box (Masked) -->
+          <div class="pin-input-group" id="pin-input-container">
+            <input type="password" maxlength="1" inputmode="numeric" pattern="[0-9]*" class="pin-digit-box" data-index="0" placeholder="" autocomplete="off" aria-label="PIN Digit 1" />
+            <input type="password" maxlength="1" inputmode="numeric" pattern="[0-9]*" class="pin-digit-box" data-index="1" placeholder="" autocomplete="off" aria-label="PIN Digit 2" />
+            <input type="password" maxlength="1" inputmode="numeric" pattern="[0-9]*" class="pin-digit-box" data-index="2" placeholder="" autocomplete="off" aria-label="PIN Digit 3" />
+            <input type="password" maxlength="1" inputmode="numeric" pattern="[0-9]*" class="pin-digit-box" data-index="3" placeholder="" autocomplete="off" aria-label="PIN Digit 4" />
+          </div>
+
+          <!-- Animated Error Message -->
+          <div id="pin-error-banner" class="error-banner hidden">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span id="error-text">Incorrect PIN. Please check your physical card.</span>
+          </div>
+
+          <!-- Unlock Action Button -->
+          <button id="unlock-submit-btn" class="btn-unlock-action">
+            <i class="fa-solid fa-key"></i>
+            <span>Unlock Secret Letter</span>
+            <div class="btn-shimmer"></div>
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- LETTER REVEAL SECTION -->
+    <section id="letter-section" class="section-view hidden-view">
+      <div class="letter-view-container">
+
+        <div class="letter-top-nav">
+          <button id="back-to-home-btn" class="btn-glass-back">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Return to Home</span>
+          </button>
+
+          <button id="replay-envelope-btn" class="btn-glass-back btn-replay-anim" title="Replay Envelope Unfolding Animation">
+            <i class="fa-solid fa-envelope-open-text"></i>
+            <span>Replay Envelope</span>
+          </button>
+        </div>
+
+        <!-- 3D Interactive Envelope Scene -->
+        <div class="envelope-scene" id="envelope-scene">
+          <div class="envelope-wrapper" id="envelope-wrapper">
+            
+            <!-- Envelope Back Interior Pocket -->
+            <div class="envelope-back" id="envelope-back"></div>
+
+            <!-- Top Flap with Wax Seal -->
+            <div class="envelope-flap" id="envelope-flap">
+              <div class="wax-seal" id="wax-seal">
+                <div class="seal-inner">
+                  <i class="fa-solid fa-water"></i>
+                  <span>Hindon River</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Front Envelope Pocket -->
+            <div class="envelope-pocket-front" id="envelope-pocket-front">
+              <div class="pocket-fold-left"></div>
+              <div class="pocket-fold-right"></div>
+              <div class="pocket-fold-bottom"></div>
+            </div>
+
+            <!-- Glassmorphism Letter Card (Drawn out of envelope) -->
+            <div class="glass-card letter-glass-card" id="letter-card-element">
+              
+              <!-- Floral Vines & Leaves Border Decorations -->
+              <div class="letter-floral-vines" aria-hidden="true">
+                <!-- Top Left Corner Vine -->
+                <svg class="vine-svg vine-top-left" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M 0,20 Q 30,15 60,35 T 110,40 Q 135,50 145,10" stroke="url(#vineGradTL)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <path d="M 20,0 Q 15,30 35,60 T 40,110 Q 50,135 10,145" stroke="url(#vineGradTL)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <path d="M 35,22 C 30,10 45,8 48,22 C 45,30 30,30 35,22 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 60,35 C 52,22 68,18 72,32 C 68,42 52,42 60,35 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 110,40 C 105,25 120,22 122,38 C 118,48 102,48 110,40 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 22,35 C 10,30 8,45 22,48 C 30,45 30,30 22,35 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 35,60 C 22,52 18,68 32,72 C 42,68 42,52 35,60 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 40,110 C 25,105 22,120 38,122 C 48,118 48,102 40,110 Z" fill="#34d399" opacity="0.9"/>
+                  <g transform="translate(80, 42)">
+                    <circle cx="0" cy="-6" r="5" fill="#f472b6" opacity="0.9"/>
+                    <circle cx="6" cy="0" r="5" fill="#f472b6" opacity="0.9"/>
+                    <circle cx="0" cy="6" r="5" fill="#f472b6" opacity="0.9"/>
+                    <circle cx="-6" cy="0" r="5" fill="#f472b6" opacity="0.9"/>
+                    <circle cx="0" cy="0" r="4" fill="#fbbf24"/>
+                  </g>
+                  <g transform="translate(42, 85)">
+                    <circle cx="0" cy="-5" r="4.5" fill="#38bdf8" opacity="0.9"/>
+                    <circle cx="5" cy="0" r="4.5" fill="#38bdf8" opacity="0.9"/>
+                    <circle cx="0" cy="5" r="4.5" fill="#38bdf8" opacity="0.9"/>
+                    <circle cx="-5" cy="0" r="4.5" fill="#38bdf8" opacity="0.9"/>
+                    <circle cx="0" cy="0" r="3.5" fill="#fef08a"/>
+                  </g>
+                  <circle cx="145" cy="10" r="3" fill="#fbbf24"/>
+                  <circle cx="10" cy="145" r="3" fill="#f472b6"/>
+                  <defs>
+                    <linearGradient id="vineGradTL" x1="0" y1="0" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#2dd4bf"/>
+                      <stop offset="50%" stop-color="#34d399"/>
+                      <stop offset="100%" stop-color="#f472b6"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+
+                <!-- Top Right Corner Vine -->
+                <svg class="vine-svg vine-top-right" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M 160,20 Q 130,15 100,35 T 50,40 Q 25,50 15,10" stroke="url(#vineGradTR)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <path d="M 140,0 Q 145,30 125,60 T 120,110 Q 110,135 150,145" stroke="url(#vineGradTR)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <path d="M 125,22 C 130,10 115,8 112,22 C 115,30 130,30 125,22 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 100,35 C 108,22 92,18 88,32 C 92,42 108,42 100,35 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 50,40 C 55,25 40,22 38,38 C 42,48 58,48 50,40 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 138,35 C 150,30 152,45 138,48 C 130,45 130,30 138,35 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 125,60 C 138,52 142,68 128,72 C 118,68 118,52 125,60 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 120,110 C 135,105 138,120 122,122 C 112,118 112,102 120,110 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <g transform="translate(80, 42)">
+                    <circle cx="0" cy="-6" r="5" fill="#fb7185" opacity="0.9"/>
+                    <circle cx="6" cy="0" r="5" fill="#fb7185" opacity="0.9"/>
+                    <circle cx="0" cy="6" r="5" fill="#fb7185" opacity="0.9"/>
+                    <circle cx="-6" cy="0" r="5" fill="#fb7185" opacity="0.9"/>
+                    <circle cx="0" cy="0" r="4" fill="#fef08a"/>
+                  </g>
+                  <g transform="translate(118, 85)">
+                    <circle cx="0" cy="-5" r="4.5" fill="#a78bfa" opacity="0.9"/>
+                    <circle cx="5" cy="0" r="4.5" fill="#a78bfa" opacity="0.9"/>
+                    <circle cx="0" cy="5" r="4.5" fill="#a78bfa" opacity="0.9"/>
+                    <circle cx="-5" cy="0" r="4.5" fill="#a78bfa" opacity="0.9"/>
+                    <circle cx="0" cy="0" r="3.5" fill="#fbbf24"/>
+                  </g>
+                  <circle cx="15" cy="10" r="3" fill="#f472b6"/>
+                  <circle cx="150" cy="145" r="3" fill="#2dd4bf"/>
+                  <defs>
+                    <linearGradient id="vineGradTR" x1="160" y1="0" x2="0" y2="160" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#34d399"/>
+                      <stop offset="50%" stop-color="#2dd4bf"/>
+                      <stop offset="100%" stop-color="#fb7185"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+
+                <!-- Bottom Left Corner Vine -->
+                <svg class="vine-svg vine-bottom-left" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M 0,140 Q 30,145 60,125 T 110,120 Q 135,110 145,150" stroke="url(#vineGradBL)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <path d="M 20,160 Q 15,130 35,100 T 40,50 Q 50,25 10,15" stroke="url(#vineGradBL)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <path d="M 35,138 C 30,150 45,152 48,138 C 45,130 30,130 35,138 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 60,125 C 52,138 68,142 72,128 C 68,118 52,118 60,125 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 110,120 C 105,135 120,138 122,122 C 118,112 102,112 110,120 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 22,125 C 10,130 8,115 22,112 C 30,115 30,130 22,125 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 35,100 C 22,108 18,92 32,88 C 42,92 42,108 35,100 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 40,50 C 25,55 22,40 38,38 C 48,42 48,58 40,50 Z" fill="#34d399" opacity="0.9"/>
+                  <g transform="translate(80, 118)">
+                    <circle cx="0" cy="-5" r="4.5" fill="#f472b6" opacity="0.9"/>
+                    <circle cx="5" cy="0" r="4.5" fill="#f472b6" opacity="0.9"/>
+                    <circle cx="0" cy="5" r="4.5" fill="#f472b6" opacity="0.9"/>
+                    <circle cx="-5" cy="0" r="4.5" fill="#f472b6" opacity="0.9"/>
+                    <circle cx="0" cy="0" r="3.5" fill="#fbbf24"/>
+                  </g>
+                  <g transform="translate(42, 75)">
+                    <circle cx="0" cy="-5" r="4.5" fill="#38bdf8" opacity="0.9"/>
+                    <circle cx="5" cy="0" r="4.5" fill="#38bdf8" opacity="0.9"/>
+                    <circle cx="0" cy="5" r="4.5" fill="#38bdf8" opacity="0.9"/>
+                    <circle cx="-5" cy="0" r="4.5" fill="#38bdf8" opacity="0.9"/>
+                    <circle cx="0" cy="0" r="3.5" fill="#fef08a"/>
+                  </g>
+                  <circle cx="145" cy="150" r="3" fill="#38bdf8"/>
+                  <circle cx="10" cy="15" r="3" fill="#fbbf24"/>
+                  <defs>
+                    <linearGradient id="vineGradBL" x1="0" y1="160" x2="160" y2="0" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#34d399"/>
+                      <stop offset="50%" stop-color="#2dd4bf"/>
+                      <stop offset="100%" stop-color="#f472b6"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+
+                <!-- Bottom Right Corner Vine -->
+                <svg class="vine-svg vine-bottom-right" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M 160,140 Q 130,145 100,125 T 50,120 Q 25,110 15,150" stroke="url(#vineGradBR)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <path d="M 140,160 Q 145,130 125,100 T 120,50 Q 110,25 150,15" stroke="url(#vineGradBR)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <path d="M 125,138 C 130,150 115,152 112,138 C 115,130 130,130 125,138 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 100,125 C 108,138 92,142 88,128 C 92,118 108,118 100,125 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 50,120 C 55,135 40,138 38,122 C 42,112 58,112 50,120 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 138,125 C 150,130 152,115 138,112 C 130,115 130,130 138,125 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <path d="M 125,100 C 138,108 142,92 128,88 C 118,92 118,108 125,100 Z" fill="#34d399" opacity="0.9"/>
+                  <path d="M 120,50 C 135,55 138,40 122,38 C 112,42 112,58 120,50 Z" fill="#2dd4bf" opacity="0.85"/>
+                  <g transform="translate(80, 118)">
+                    <circle cx="0" cy="-5" r="4.5" fill="#fb7185" opacity="0.9"/>
+                    <circle cx="5" cy="0" r="4.5" fill="#fb7185" opacity="0.9"/>
+                    <circle cx="0" cy="5" r="4.5" fill="#fb7185" opacity="0.9"/>
+                    <circle cx="-5" cy="0" r="4.5" fill="#fb7185" opacity="0.9"/>
+                    <circle cx="0" cy="0" r="3.5" fill="#fef08a"/>
+                  </g>
+                  <g transform="translate(118, 75)">
+                    <circle cx="0" cy="-5" r="4.5" fill="#a78bfa" opacity="0.9"/>
+                    <circle cx="5" cy="0" r="4.5" fill="#a78bfa" opacity="0.9"/>
+                    <circle cx="0" cy="5" r="4.5" fill="#a78bfa" opacity="0.9"/>
+                    <circle cx="-5" cy="0" r="4.5" fill="#a78bfa" opacity="0.9"/>
+                    <circle cx="0" cy="0" r="3.5" fill="#fbbf24"/>
+                  </g>
+                  <circle cx="15" cy="150" r="3" fill="#2dd4bf"/>
+                  <circle cx="150" cy="15" r="3" fill="#fb7185"/>
+                  <defs>
+                    <linearGradient id="vineGradBR" x1="160" y1="160" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#2dd4bf"/>
+                      <stop offset="50%" stop-color="#34d399"/>
+                      <stop offset="100%" stop-color="#a78bfa"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+
+                <!-- Side Border Vine Connectors -->
+                <div class="vine-border-line vine-border-left"></div>
+                <div class="vine-border-line vine-border-right"></div>
+              </div>
+              
+              <div class="letter-header">
+                <div class="letter-header-top">
+                  <div class="letter-stamp">
+                    <i class="fa-solid fa-water"></i>
+                    <span>CoC Hindon River</span>
+                  </div>
+
+                  <!-- Student Personal Polaroid Photo -->
+                  <div class="student-polaroid-frame" id="student-polaroid-box">
+                    <div class="student-polaroid-img-wrap">
+                      <img id="student-letter-photo" src="./src/assets/images/student_krish_portrait_1784914442054.jpg" alt="Student Portrait" class="student-polaroid-img" referrerPolicy="no-referrer" />
+                    </div>
+                    <span class="student-polaroid-caption" id="student-polaroid-caption">Memory 📸</span>
+                  </div>
+                </div>
+
+                <h2 id="letter-student-greeting" class="letter-salutation">Dear Student,</h2>
+              </div>
+
+              <div class="letter-divider">
+                <span class="divider-line"></span>
+                <i class="fa-solid fa-feather-pointed divider-icon"></i>
+                <span class="divider-line"></span>
+              </div>
+
+              <div class="letter-body-content" id="letter-body-container">
+                <!-- Dynamic Letter Paragraphs Injected Here -->
+              </div>
+
+              <div class="letter-footer">
+                <div class="letter-signature-block">
+                  <p class="sig-valediction">With warmth, care & excitement,</p>
+                  <h3 class="sig-names">— Krish & Nidhi</h3>
+                  <p class="sig-role">Student Mitrs • Circle of Care: Hindon River</p>
+                  <p class="sig-univ">Ahmedabad University</p>
+                </div>
+              </div>
+
+              <!-- Bottom Action Buttons -->
+              <div class="letter-actions-bar">
+                <button id="download-letter-btn" class="btn-action-primary">
+                  <i class="fa-solid fa-file-arrow-down"></i>
+                  <span>Download Letter PDF</span>
+                </button>
+                <button id="lock-letter-btn" class="btn-action-glass">
+                  <i class="fa-solid fa-lock"></i>
+                  <span>Lock Letter</span>
+                </button>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast-notification" class="toast-popup hidden-toast">
+    <i class="fa-solid fa-circle-check" id="toast-icon"></i>
+    <span id="toast-message">Action successful</span>
+  </div>
+
+  <!-- Application Logic -->
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Hindon River - Circle of Care",
+  "description": "Interactive 3D Orientation Experience for Ahmedabad University Hindon River Circle of Care",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
