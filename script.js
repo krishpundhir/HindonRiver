@@ -441,34 +441,6 @@ And if you ever need anything, or nothing at all, just come and say hi. We'd gen
 See you around campus.❤️`
   },
 
-  "5462": {
-    name: "Ria",
-    pin: "5462",
-    themeName: "Cherry Blossom & Rose Quartz",
-    colors: {
-      primary: "#be123c",
-      primaryLight: "#f43f5e",
-      accent: "#fecdd3",
-      accentGlow: "rgba(254, 205, 211, 0.4)",
-      bgGradient: "linear-gradient(135deg, #4c0519 0%, #9f1239 50%, #881337 100%)",
-      cardBg: "rgba(40, 5, 15, 0.8)",
-      textAccent: "#ffe4e6",
-      particleColor: 0xfb7185,
-      lightColor: 0xe11d48
-    },
-    letter: `Dear Ria,
-
-One thing I really hope you don't do over the next few months is compare your beginning with someone else's journey. You'll meet people who seem confident from Day 1. People who make friends instantly. People who already know what career they want. People who look like they've got everything sorted.
-
-Most of the time...They don't. Everyone is figuring things out in their own way, even if it doesn't look like it.
-
-So be patient with yourself. You don't have to become someone impressive overnight. Just keep showing up. Keep learning. Keep being curious. The rest has a funny way of falling into place when you least expect it.
-
-And if you ever need anything, or nothing at all, just come and say hi. We'd genuinely love to know how you're doing.
-
-See you around campus.❤️`
-  },
-
   "8275": {
     name: "Deeya",
     pin: "8275",
@@ -501,22 +473,81 @@ We may have known you for only a few days, but somehow that doesn't really matte
 There are already two seniors quietly cheering for you.`
   },
 
-  "1637": {
-    name: "Harnav",
-    pin: "1637",
-    themeName: "Alpine River & Glacier Blue",
+  "7369": {
+    name: "Param",
+    pin: "7369",
+    photo: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80",
+    themeName: "Olive Sage & Serene Valley",
     colors: {
-      primary: "#1e40af",
-      primaryLight: "#3b82f6",
-      accent: "#bfdbfe",
-      accentGlow: "rgba(191, 219, 254, 0.4)",
-      bgGradient: "linear-gradient(135deg, #172554 0%, #1e40af 50%, #1e1b4b 100%)",
-      cardBg: "rgba(10, 20, 50, 0.8)",
-      textAccent: "#dbeafe",
+      primary: "#4a5735",
+      primaryLight: "#65774a",
+      accent: "#a2b380",
+      accentGlow: "rgba(162, 179, 128, 0.4)",
+      bgGradient: "linear-gradient(135deg, #1f2615 0%, #4a5735 50%, #2f3821 100%)",
+      cardBg: "rgba(25, 32, 18, 0.8)",
+      textAccent: "#cbe3a5",
+      particleColor: 0xa2b380,
+      lightColor: 0x65774a
+    },
+    letter: `Dear Param,
+
+One thing I really hope you don't do over the next few months is compare your beginning with someone else's journey. You'll meet people who seem confident from Day 1. People who make friends instantly. People who already know what career they want. People who look like they've got everything sorted.
+
+Most of the time...They don't. Everyone is figuring things out in their own way, even if it doesn't look like it.
+
+So be patient with yourself. You don't have to become someone impressive overnight. Just keep showing up. Keep learning. Keep being curious. The rest has a funny way of falling into place when you least expect it.
+
+And if you ever need anything, or nothing at all, just come and say hi. We'd genuinely love to know how you're doing.
+
+See you around campus.❤️`
+  },
+
+  "8415": {
+    name: "Naisargi",
+    pin: "8415",
+    photo: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
+    themeName: "Forest Willow & Sunrise Meadow",
+    colors: {
+      primary: "#385230",
+      primaryLight: "#4e7043",
+      accent: "#88b04b",
+      accentGlow: "rgba(136, 176, 75, 0.4)",
+      bgGradient: "linear-gradient(135deg, #182614 0%, #385230 50%, #22361d 100%)",
+      cardBg: "rgba(20, 32, 17, 0.8)",
+      textAccent: "#c5e192",
+      particleColor: 0x88b04b,
+      lightColor: 0x4e7043
+    },
+    letter: `Dear Naisargi,
+
+One thing I really hope you don't do over the next few months is compare your beginning with someone else's journey. You'll meet people who seem confident from Day 1. People who make friends instantly. People who already know what career they want. People who look like they've got everything sorted.
+
+Most of the time...They don't. Everyone is figuring things out in their own way, even if it doesn't look like it.
+
+So be patient with yourself. You don't have to become someone impressive overnight. Just keep showing up. Keep learning. Keep being curious. The rest has a funny way of falling into place when you least expect it.
+
+And if you ever need anything, or nothing at all, just come and say hi. We'd genuinely love to know how you're doing.
+
+See you around campus.❤️`
+  },
+
+  "2584": {
+    name: "Manthan",
+    pin: "2584",
+    photo: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=600&q=80",
+    themeName: "Cobalt Alpine & Musical Stream",
+    colors: {
+      primary: "#0d3b66",
+      primaryLight: "#1d4ed8",
+      accent: "#60a5fa",
+      accentGlow: "rgba(96, 165, 250, 0.4)",
+      bgGradient: "linear-gradient(135deg, #091e36 0%, #0d3b66 50%, #031527 100%)",
+      cardBg: "rgba(10, 30, 55, 0.8)",
+      textAccent: "#93c5fd",
       particleColor: 0x60a5fa,
       lightColor: 0x2563eb
     },
-    letter: `Dear Harnav,
+    letter: `Dear Manthan,
 
 One thing I really hope you don't do over the next few months is compare your beginning with someone else's journey. You'll meet people who seem confident from Day 1. People who make friends instantly. People who already know what career they want. People who look like they've got everything sorted.
 
