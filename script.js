@@ -1077,38 +1077,50 @@ function revealStudentLetter(student) {
   // Populate DOM Letter Details
   const greetingEl = document.getElementById('letter-student-greeting');
   const bodyEl = document.getElementById('letter-body-container');
-  //const photoEl = document.getElementById('student-letter-photo');
-  //const photoCaptionEl = document.getElementById('student-polaroid-caption');
+  /*
+  const photoEl = document.getElementById('student-letter-photo');
+  const photoCaptionEl = document.getElementById('student-polaroid-caption');
+  */
 
   if (greetingEl) greetingEl.textContent = `Dear ${student.name},`;
 
+  /* Photo element loading logic disabled / commented out
   if (photoEl) {
-    photoEl.src = student.photo || './src/assets/images/student_krish_portrait_1784914442054.jpeg';
+    const primaryPhoto = student.photo || `./src/assets/images/${student.name}Char.jpeg`;
+    photoEl.src = primaryPhoto;
     photoEl.alt = `${student.name}'s Portrait`;
+
+    photoEl.onerror = function() {
+      const currentSrc = this.src;
+      if (currentSrc.endsWith('.jpeg')) {
+        this.src = currentSrc.replace('.jpeg', '.jpg');
+      } else if (currentSrc.endsWith('.jpg')) {
+        this.src = currentSrc.replace('.jpg', '.png');
+      } else if (currentSrc.endsWith('.png')) {
+        this.src = student.fallbackPhoto || 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80';
+      } else {
+        this.onerror = null;
+      }
+    };
   }
 
   if (photoCaptionEl) {
     photoCaptionEl.textContent = `${student.name} • COC '26 📸`;
   }
+  */
 
   // Format Letter Paragraphs
-  if (photoEl) {
-  const primaryPhoto = student.photo || `./src/assets/images/${student.name}Char.jpeg`;
-  photoEl.src = primaryPhoto;
-  photoEl.alt = `${student.name}'s Portrait`;
-
-  // Automatic extension fallback (.jpeg -> .jpg -> .png -> fallback)
-  photoEl.onerror = function() {
-    const currentSrc = this.src;
-    if (currentSrc.endsWith('.jpeg')) {
-      this.src = currentSrc.replace('.jpeg', '.jpg');
-    } else if (currentSrc.endsWith('.jpg')) {
-      this.src = currentSrc.replace('.jpg', '.png');
-    } else {
-      this.onerror = null;
-    }
-  };
-}
+  if (bodyEl) {
+    bodyEl.innerHTML = '';
+    const paragraphs = student.letter.split('\n\n');
+    paragraphs.forEach(pText => {
+      if (pText.trim()) {
+        const p = document.createElement('p');
+        p.textContent = pText.trim();
+        bodyEl.appendChild(p);
+      }
+    });
+  }
 
   // View Switch Animation
   const homeSection = document.getElementById('home-section');
