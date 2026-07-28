@@ -1077,8 +1077,8 @@ function revealStudentLetter(student) {
   // Populate DOM Letter Details
   const greetingEl = document.getElementById('letter-student-greeting');
   const bodyEl = document.getElementById('letter-body-container');
-  const photoEl = document.getElementById('student-letter-photo');
-  const photoCaptionEl = document.getElementById('student-polaroid-caption');
+  //const photoEl = document.getElementById('student-letter-photo');
+  //const photoCaptionEl = document.getElementById('student-polaroid-caption');
 
   if (greetingEl) greetingEl.textContent = `Dear ${student.name},`;
 
