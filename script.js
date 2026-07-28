@@ -12,7 +12,7 @@ const students = {
   "4827": {
     name: "Krish",
     pin: "4827",
-    photo: "./src/assets/images/KrishChar.jpg",
+    photo: "./src/assets/images/KrishChar.jpeg",
     themeName: "Cyber Emerald & Teal",
     colors: {
       primary: "#0d7a82",
@@ -41,7 +41,7 @@ See you around campus.❤️`
   "9154": {
     name: "Arnav",
     pin: "9154",
-    photo: "./src/assets/images/ArnavChar.jpg",
+    photo: "./src/assets/images/ArnavChar.jpeg",
     themeName: "Sand Gold & Warm Sepia",
     colors: {
       primary: "#78350f",
@@ -78,7 +78,7 @@ We're really happy you're here.`
   "3608": {
     name: "Sahana",
     pin: "3608",
-    photo: "./src/assets/images/SahanaChar.jpg",
+    photo: "./src/assets/images/SahanaChar.jpeg",
     themeName: "Midnight Sapphire & Golden Moon",
     colors: {
       primary: "#1e3a8a",
@@ -146,7 +146,7 @@ See you around. ❤️`
   "5289": {
     name: "Samiksha",
     pin: "5289",
-    photo: "./src/assets/images/SamikshaChar.jpg",
+    photo: "./src/assets/images/SamikshaChar.jpeg",
     themeName: "Terracotta Peach & Warm Coral",
     colors: {
       primary: "#c2410c",
@@ -249,7 +249,7 @@ See you around.`
   "6524": {
     name: "Prem",
     pin: "6524",
-    photo: "./src/assets/images/PremChar.jpg",
+    photo: "./src/assets/images/PremChar.jpeg",
     themeName: "Autumn Copper & Sunburst Gold",
     colors: {
       primary: "#ea580c",
@@ -344,7 +344,7 @@ We're really glad you're here.`
   "9043": {
     name: "Shlok",
     pin: "9043",
-    photo: "./src/assets/images/ShlokChar.jpg",
+    photo: "./src/assets/images/ShlokChar.jpeg",
     themeName: "Ocean Beacon & Navy Dusk",
     colors: {
       primary: "#1e3a8a",
@@ -383,7 +383,7 @@ We're genuinely happy your story continues here. See you around campus.`
   "7158": {
     name: "Aryaa",
     pin: "7158",
-    photo: "./src/assets/images/AryaaChar.jpg",
+    photo: "./src/assets/images/AryaaChar.jpeg",
     themeName: "Harmonic Lavender & Sunset Bloom",
     colors: {
       primary: "#5b21b6",
@@ -446,7 +446,7 @@ See you around campus.❤️`
   "8275": {
     name: "Deeya",
     pin: "8275",
-    photo: "./src/assets/images/DeeyaChar.jpg",
+    photo: "./src/assets/images/DeeyaChar.jpeg",
     themeName: "Sunset Coral & Golden Petals",
     colors: {
       primary: "#c2410c",
@@ -479,7 +479,7 @@ There are already two seniors quietly cheering for you.`
   "7369": {
     name: "Param",
     pin: "7369",
-    photo: "./src/assets/images/ParamChar.jpg",
+    photo: "./src/assets/images/ParamChar.jpeg",
     themeName: "Olive Sage & Serene Valley",
     colors: {
       primary: "#4a5735",
@@ -508,7 +508,7 @@ See you around campus.❤️`
   "8415": {
     name: "Naisargi",
     pin: "8415",
-    photo: "./src/assets/images/NaisargiChar.jpg",
+    photo: "./src/assets/images/NaisargiChar.jpeg",
     themeName: "Forest Willow & Sunrise Meadow",
     colors: {
       primary: "#385230",
@@ -537,7 +537,7 @@ See you around campus.❤️`
   "2584": {
     name: "Manthan",
     pin: "2584",
-    photo: "./src/assets/images/ManthanChar.jpg",
+    photo: "./src/assets/images/ManthanChar.jpeg",
     themeName: "Cobalt Alpine & Musical Stream",
     colors: {
       primary: "#0d3b66",
@@ -566,7 +566,7 @@ See you around campus.❤️`
   "6901": {
     name: "Tia",
     pin: "6901",
-    photo: "./src/assets/images/Tia.jpg",
+    photo: "./src/assets/images/Tia.jpeg",
     themeName: "Imperial Sage & Heritage River",
     colors: {
       primary: "#1b4332",
@@ -1083,7 +1083,7 @@ function revealStudentLetter(student) {
   if (greetingEl) greetingEl.textContent = `Dear ${student.name},`;
 
   if (photoEl) {
-    photoEl.src = student.photo || './src/assets/images/student_krish_portrait_1784914442054.jpg';
+    photoEl.src = student.photo || './src/assets/images/student_krish_portrait_1784914442054.jpeg';
     photoEl.alt = `${student.name}'s Portrait`;
   }
 
@@ -1092,17 +1092,23 @@ function revealStudentLetter(student) {
   }
 
   // Format Letter Paragraphs
-  if (bodyEl) {
-    bodyEl.innerHTML = '';
-    const paragraphs = student.letter.split('\n\n');
-    paragraphs.forEach(pText => {
-      if (pText.trim()) {
-        const p = document.createElement('p');
-        p.textContent = pText.trim();
-        bodyEl.appendChild(p);
-      }
-    });
-  }
+  if (photoEl) {
+  const primaryPhoto = student.photo || `./src/assets/images/${student.name}Char.jpeg`;
+  photoEl.src = primaryPhoto;
+  photoEl.alt = `${student.name}'s Portrait`;
+
+  // Automatic extension fallback (.jpeg -> .jpg -> .png -> fallback)
+  photoEl.onerror = function() {
+    const currentSrc = this.src;
+    if (currentSrc.endsWith('.jpeg')) {
+      this.src = currentSrc.replace('.jpeg', '.jpg');
+    } else if (currentSrc.endsWith('.jpg')) {
+      this.src = currentSrc.replace('.jpg', '.png');
+    } else {
+      this.onerror = null;
+    }
+  };
+}
 
   // View Switch Animation
   const homeSection = document.getElementById('home-section');
