@@ -12,7 +12,7 @@ const students = {
   "4827": {
     name: "Krish",
     pin: "4827",
-    photo: "./src/assets/images/student_krish_portrait_1784914442054.jpg",
+    photo: "./src/assets/images/KrishChar.jpeg",
     themeName: "Cyber Emerald & Teal",
     colors: {
       primary: "#0d7a82",
@@ -41,7 +41,7 @@ See you around campus.❤️`
   "9154": {
     name: "Arnav",
     pin: "9154",
-    photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
+    photo: "./src/assets/images/ArnavChar.jpeg",
     themeName: "Sand Gold & Warm Sepia",
     colors: {
       primary: "#78350f",
@@ -78,7 +78,7 @@ We're really happy you're here.`
   "3608": {
     name: "Sahana",
     pin: "3608",
-    photo: "./src/assets/images/student_sahana_portrait_1784914456669.jpg",
+    photo: "./src/assets/images/SahanaChar.jpeg",
     themeName: "Midnight Sapphire & Golden Moon",
     colors: {
       primary: "#1e3a8a",
@@ -146,7 +146,7 @@ See you around. ❤️`
   "5289": {
     name: "Samiksha",
     pin: "5289",
-    photo: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80",
+    photo: "./src/assets/images/SamikshaChar.jpeg",
     themeName: "Terracotta Peach & Warm Coral",
     colors: {
       primary: "#c2410c",
@@ -249,7 +249,7 @@ See you around.`
   "6524": {
     name: "Prem",
     pin: "6524",
-    photo: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
+    photo: "./src/assets/images/PremChar.jpeg",
     themeName: "Autumn Copper & Sunburst Gold",
     colors: {
       primary: "#ea580c",
@@ -344,6 +344,7 @@ We're really glad you're here.`
   "9043": {
     name: "Shlok",
     pin: "9043",
+    photo: "./src/assets/images/ShlokChar.jpeg",
     themeName: "Ocean Beacon & Navy Dusk",
     colors: {
       primary: "#1e3a8a",
@@ -382,6 +383,7 @@ We're genuinely happy your story continues here. See you around campus.`
   "7158": {
     name: "Aryaa",
     pin: "7158",
+    photo: "./src/assets/images/AryaaChar.jpeg",
     themeName: "Harmonic Lavender & Sunset Bloom",
     colors: {
       primary: "#5b21b6",
@@ -444,6 +446,7 @@ See you around campus.❤️`
   "8275": {
     name: "Deeya",
     pin: "8275",
+    photo: "./src/assets/images/DeeyaChar.jpeg",
     themeName: "Sunset Coral & Golden Petals",
     colors: {
       primary: "#c2410c",
@@ -476,7 +479,7 @@ There are already two seniors quietly cheering for you.`
   "7369": {
     name: "Param",
     pin: "7369",
-    photo: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80",
+    photo: "./src/assets/images/ParamChar.jpeg",
     themeName: "Olive Sage & Serene Valley",
     colors: {
       primary: "#4a5735",
@@ -505,7 +508,7 @@ See you around campus.❤️`
   "8415": {
     name: "Naisargi",
     pin: "8415",
-    photo: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
+    photo: "./src/assets/images/NaisargiChar.jpeg",
     themeName: "Forest Willow & Sunrise Meadow",
     colors: {
       primary: "#385230",
@@ -534,7 +537,7 @@ See you around campus.❤️`
   "2584": {
     name: "Manthan",
     pin: "2584",
-    photo: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=600&q=80",
+    photo: "./src/assets/images/ManthanChar.jpeg",
     themeName: "Cobalt Alpine & Musical Stream",
     colors: {
       primary: "#0d3b66",
@@ -563,6 +566,7 @@ See you around campus.❤️`
   "6901": {
     name: "Tia",
     pin: "6901",
+    photo: "./src/assets/images/Tia.jpeg",
     themeName: "Imperial Sage & Heritage River",
     colors: {
       primary: "#1b4332",
